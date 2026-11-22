@@ -8,10 +8,16 @@
     <title>Cyrillo Praditya Soeharto — Portfolio</title>
     <link rel="icon" href="assets/ello.svg" type="image/svg+xml">
     <link rel="preload" href="assets/big-shoulders-display.woff" as="font" type="font/woff" crossorigin>
-    <link rel="stylesheet" href="style.css?v=674056c3">
-    <script src="script.js?v=a10e63da" defer></script>
+    <link rel="stylesheet" href="style.css?v=d8a5f959">
+    <script src="script.js?v=d9cd292f" defer></script>
 </head>
 <body id="top">
+    <div class="site-intro" data-site-intro aria-hidden="true" hidden>
+        <div class="intro-mark" data-wordmark="ELLO.">
+            <span>E<span class="intro-letter">L</span>LO<span class="intro-period">.</span></span>
+        </div>
+        <p class="intro-label" data-intro-label>Loading</p>
+    </div>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
         <div class="container header-inner">
@@ -22,138 +28,212 @@
                 <a href="#contact">Contact</a>
             </nav>
             <a class="header-link" href="https://github.com/crylllo" target="_blank" rel="noopener">GitHub</a>
+            <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-menu" hidden>
+                Menu <span class="menu-icon" aria-hidden="true"></span>
+            </button>
         </div>
     </header>
 
-    <main id="main" tabindex="-1">
-        <section class="hero" aria-labelledby="page-title">
-            <div class="container hero-grid">
-                <div class="hero-copy">
-                    <p class="kicker hero-kicker">Computer Science · Universitas Indonesia</p>
-                    <h1 id="page-title" class="hero-title">
-                        <span class="name-line">Cyrillo Praditya</span>
-                        <span class="name-line">Soeharto<span class="hero-period" aria-hidden="true">.</span></span>
-                    </h1>
-                    <p class="hero-intro">I build web apps, automate everyday workflows, and run a home lab to learn how software gets deployed.</p>
-                    <div class="hero-actions">
-                        <a class="button button--accent" href="#projects">Explore my work</a>
-                        <a class="button" href="#about">About me</a>
-                    </div>
+    <dialog id="site-menu" class="site-menu" aria-label="Site menu">
+        <div class="menu-panel">
+            <div class="container menu-content">
+                <div class="menu-top">
+                    <a class="wordmark" href="index.html" aria-label="Ello, home">ello<span>.</span></a>
+                    <button type="button" class="menu-toggle" data-menu-close autofocus>
+                        Close <span class="menu-icon menu-icon--close" aria-hidden="true"></span>
+                    </button>
                 </div>
-                <div class="portrait">
-                    <div class="portrait-mat">
-                        <div class="portrait-frame" data-portrait>
-                            <img
-                                class="portrait-image"
-                                src="assets/portrait.webp"
-                                srcset="assets/portrait-small.webp 480w, assets/portrait.webp 960w"
-                                sizes="(min-width: 90rem) 448px, (min-width: 48rem) 33vw, 90vw"
-                                width="960" height="1150"
-                                alt="Cyrillo Praditya Soeharto outdoors, wearing a yellow university jacket"
-                                fetchpriority="high">
-                        </div>
-                    </div>
-                </div>
+                <nav class="menu-navigation" aria-label="Main navigation">
+                    <a href="index.html" aria-current="page"><span>Home</span></a>
+                    <a href="#projects"><span>Work</span></a>
+                    <a href="#about"><span>About</span></a>
+                    <a href="#contact"><span>Contact</span></a>
+                    <a href="https://github.com/crylllo" target="_blank" rel="noopener"><span>GitHub</span></a>
+                </nav>
             </div>
-        </section>
-
-        <section id="projects" class="work-band" aria-labelledby="work-title">
-            <div class="container section-inner">
-                <div class="section-heading">
-                    <h2 id="work-title" class="display-title">Selected work</h2>
-                    <a class="button" href="projects.html">All projects</a>
-                </div>
-
-                <div class="work-grid">
-                    <article class="work-card work-card--lead">
-                        <div class="cover cover--venyuk">
-                            <div class="cover-art">
-                                <img src="assets/venyuk.webp" width="1258" height="765" alt="Venyuk's sports venue booking page shown on a laptop" loading="lazy" decoding="async">
-                            </div>
-                        </div>
-                        <div class="work-card-body">
-                            <p class="kicker">Web &amp; mobile development</p>
-                            <h3>Venyuk</h3>
-                            <p>A reservation app for finding and booking sports venues, with web and mobile versions.</p>
-                            <div class="work-links">
-                                <a href="https://github.com/PBP-B05/venyuk" target="_blank" rel="noopener">Web repository</a>
-                                <a href="https://github.com/PBP-B05/venyuk-mobile" target="_blank" rel="noopener">Mobile repository</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="work-card">
-                        <div class="cover cover--mysawit">
-                            <div class="cover-art">
-                                <img src="assets/mysawit.webp" width="1340" height="635" alt="MySawit's plantation management sign-in screen" loading="lazy" decoding="async">
-                            </div>
-                        </div>
-                        <div class="work-card-body">
-                            <p class="kicker">Web development · Microservices</p>
-                            <h3>MySawit</h3>
-                            <p>A plantation management web app built around field operations.</p>
-                            <div class="work-links">
-                                <a href="https://github.com/LCSUI24/Documentation/blob/main/MySawit%20-%20Advprog%20A18.pdf" target="_blank" rel="noopener">Documentation</a>
-                                <a href="https://github.com/advprog-2026-A18-project" target="_blank" rel="noopener">Repositories</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="work-card">
-                        <div class="cover cover--n8n">
-                            <div class="cover-art cover-stack">
-                                <img class="stack-back" src="assets/workflow-venyuk.webp" width="1682" height="749" alt="" loading="lazy" decoding="async">
-                                <img class="stack-front" src="assets/workflow-scele.webp" width="1683" height="746" alt="An n8n workflow that sends SCeLE calendar reminders to WhatsApp" loading="lazy" decoding="async">
-                            </div>
-                        </div>
-                        <div class="work-card-body">
-                            <p class="kicker">Workflow automation</p>
-                            <h3>n8n</h3>
-                            <p>Self-hosted automations for venue booking conversations and course schedule reminders.</p>
-                            <div class="work-links">
-                                <a href="n8n_workflows.html">Browse workflows</a>
-                                <a href="https://github.com/n8n-io/n8n" target="_blank" rel="noopener">n8n on GitHub</a>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="about" class="about" aria-labelledby="about-title">
-            <div class="container about-grid section-inner">
-                <h2 id="about-title" class="display-title">About me</h2>
-                <div class="about-copy">
-                    <p>I go by Ello. I’m interested in how design choices shape the way people use software.</p>
-                    <p>Outside class, I’ve gained hands-on experience through internships, student organizations, and event committees.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="contact" aria-labelledby="contact-title">
-            <div class="container contact-grid section-inner">
-                <div>
-                    <h2 id="contact-title" class="display-title">Let’s connect.</h2>
-                    <p>Reach out about internships, collaborations, or anything I’ve built.</p>
-                    <a class="button button--ink email-button" href="mailto:elloganteng14@gmail.com">Email me</a>
-                </div>
-                <ul class="contact-links" aria-label="Find Ello online">
-                    <li><a href="https://www.linkedin.com/in/cyrillo-praditya-soeharto-b67605324/" target="_blank" rel="noopener">LinkedIn</a></li>
-                    <li><a href="https://github.com/crylllo" target="_blank" rel="noopener">GitHub</a></li>
-                    <li><a href="https://www.instagram.com/crylllo/" target="_blank" rel="noopener">Instagram</a></li>
-                    <li><a href="https://www.credly.com/users/cyrillo-soeharto" target="_blank" rel="noopener">Credly</a></li>
-                    <li><a href="https://ko-fi.com/crylllo" target="_blank" rel="noopener">Ko-fi</a></li>
-                    <li class="discord-handle">Discord <span>@similikiti4171</span></li>
-                </ul>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <p>© Cyrillo Praditya Soeharto</p>
-            <a href="#top">Back to top</a>
         </div>
-    </footer>
+    </dialog>
+
+    <div class="page-shell">
+        <main id="main" tabindex="-1">
+            <section class="hero" aria-labelledby="page-title" data-image-trail data-home-reveal>
+                <div class="trail-container" aria-hidden="true"></div>
+                <div class="container hero-grid">
+                    <div class="hero-copy">
+                        <p class="kicker hero-kicker">Computer Science · Universitas Indonesia</p>
+                        <h1 id="page-title" class="hero-title" data-weight-heading aria-label="Cyrillo Praditya Soeharto">
+                            <span class="name-line"><span class="name-line-text">Cyrillo Praditya</span></span>
+                            <span class="name-line"><span class="name-line-text">Soeharto<span class="hero-period" aria-hidden="true">.</span></span></span>
+                        </h1>
+                        <p class="hero-intro">I build web apps, automate everyday workflows, and run a home lab to learn how software gets deployed.</p>
+                        <div class="hero-actions">
+                            <a class="button button--accent" href="#projects">Explore my work</a>
+                            <a class="button" href="#about">About me</a>
+                        </div>
+                    </div>
+                    <div class="portrait">
+                        <div class="portrait-mat">
+                            <div class="portrait-frame">
+                                <img
+                                    class="portrait-image"
+                                    src="assets/portrait.webp"
+                                    srcset="assets/portrait-small.webp 480w, assets/portrait.webp 960w"
+                                    sizes="(min-width: 90rem) 448px, (min-width: 48rem) 33vw, 90vw"
+                                    width="960" height="1150"
+                                    alt="Cyrillo Praditya Soeharto outdoors, wearing a yellow university jacket"
+                                    fetchpriority="high">
+                                <canvas class="portrait-ascii" aria-hidden="true" hidden></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="work-band" aria-labelledby="work-title">
+                <div class="container section-inner">
+                    <div class="section-heading">
+                        <h2 id="work-title" class="display-title">Selected work</h2>
+                        <a class="button" href="projects.html">All projects</a>
+                    </div>
+
+                    <div class="project-gallery" data-project-gallery>
+                        <div class="gallery-player" data-gallery-player hidden>
+                            <div class="gallery-stage" data-gallery-stage role="group" aria-label="Choose a project">
+                                <img class="gallery-mark" src="assets/ello.svg" width="44" height="44" alt="">
+                            </div>
+                            <div class="gallery-controls">
+                                <button type="button" class="button" data-gallery-previous>Previous</button>
+                                <p class="gallery-position" role="status"></p>
+                                <button type="button" class="button" data-gallery-next>Next</button>
+                            </div>
+                        </div>
+
+                        <div class="work-grid gallery-projects" data-gallery-projects>
+                            <article id="featured-venyuk" class="work-card">
+                                <div class="cover cover--venyuk">
+                                    <div class="cover-art">
+                                        <img src="assets/venyuk.webp" width="1258" height="765" alt="Venyuk's sports venue booking page shown on a laptop" loading="lazy" decoding="async">
+                                    </div>
+                                </div>
+                                <div class="work-card-body">
+                                    <p class="kicker">Web &amp; mobile development</p>
+                                    <h3>Venyuk</h3>
+                                    <p>A reservation app for finding and booking sports venues, with web and mobile versions.</p>
+                                    <div class="work-links">
+                                        <a href="https://github.com/PBP-B05/venyuk" target="_blank" rel="noopener">Web repository</a>
+                                        <a href="https://github.com/PBP-B05/venyuk-mobile" target="_blank" rel="noopener">Mobile repository</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article id="featured-mysawit" class="work-card">
+                                <div class="cover cover--mysawit">
+                                    <div class="cover-art">
+                                        <img src="assets/mysawit.webp" width="1340" height="635" alt="MySawit's plantation management sign-in screen" loading="lazy" decoding="async">
+                                    </div>
+                                </div>
+                                <div class="work-card-body">
+                                    <p class="kicker">Web development · Microservices</p>
+                                    <h3>MySawit</h3>
+                                    <p>A plantation management web app built around field operations.</p>
+                                    <div class="work-links">
+                                        <a href="https://github.com/LCSUI24/Documentation/blob/main/MySawit%20-%20Advprog%20A18.pdf" target="_blank" rel="noopener">Documentation</a>
+                                        <a href="https://github.com/advprog-2026-A18-project" target="_blank" rel="noopener">Repositories</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article id="featured-n8n" class="work-card">
+                                <div class="cover cover--n8n">
+                                    <div class="cover-art cover-stack">
+                                        <img class="stack-back" src="assets/workflow-venyuk.webp" width="1682" height="749" alt="" loading="lazy" decoding="async">
+                                        <img class="stack-front" src="assets/workflow-scele.webp" width="1683" height="746" alt="An n8n workflow that sends SCeLE calendar reminders to WhatsApp" loading="lazy" decoding="async">
+                                    </div>
+                                </div>
+                                <div class="work-card-body">
+                                    <p class="kicker">Workflow automation</p>
+                                    <h3>n8n</h3>
+                                    <p>Self-hosted automations for venue booking conversations and course schedule reminders.</p>
+                                    <div class="work-links">
+                                        <a href="n8n_workflows.html">Browse workflows</a>
+                                        <a href="https://github.com/n8n-io/n8n" target="_blank" rel="noopener">n8n on GitHub</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article id="featured-rimbun" class="work-card">
+                                <div class="cover cover--rimbun">
+                                    <div class="cover-art">
+                                        <img src="assets/rimbun.webp" width="1200" height="675" alt="Rimbun branding and product concept" loading="lazy" decoding="async">
+                                    </div>
+                                </div>
+                                <div class="work-card-body">
+                                    <p class="kicker">UI/UX · Research · Fintech</p>
+                                    <h3>Rimbun</h3>
+                                    <p>A sustainable finance app concept supported by research and a Figma design.</p>
+                                    <div class="work-links">
+                                        <a href="https://www.figma.com/design/zQYraugLav9pZfrQIe2VYD/Rimbun?node-id=0-1&amp;t=W0f7rNFugJ9O6YPM-1" target="_blank" rel="noopener">Figma design</a>
+                                        <a href="https://github.com/LCSUI24/Documentation/blob/main/Rimbun%20-%20Final%20Report.pdf" target="_blank" rel="noopener">Final report</a>
+                                        <a href="https://github.com/LCSUI24/Documentation/blob/main/Rimbun.pdf" target="_blank" rel="noopener">Presentation</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article id="featured-private-server" class="work-card">
+                                <div class="cover cover--server">
+                                    <div class="cover-art">
+                                        <img src="assets/proxmox.webp" width="688" height="316" alt="Resource usage columns from the Proxmox dashboard" loading="lazy" decoding="async">
+                                    </div>
+                                </div>
+                                <div class="work-card-body">
+                                    <p class="kicker">Self-hosting · Virtualization</p>
+                                    <h3>Private Server</h3>
+                                    <p>A Proxmox home lab for running personal services and experimenting with virtualization.</p>
+                                    <div class="work-links">
+                                        <a href="https://github.com/proxmox" target="_blank" rel="noopener">Proxmox on GitHub</a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="about" aria-labelledby="about-title">
+                <div class="container about-grid section-inner">
+                    <h2 id="about-title" class="display-title">About me</h2>
+                    <div class="about-copy">
+                        <p>I go by Ello. I’m interested in how design choices shape the way people use software.</p>
+                        <p>Outside class, I’ve gained hands-on experience through internships, student organizations, and event committees.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="contact" aria-labelledby="contact-title">
+                <div class="container contact-grid section-inner">
+                    <div>
+                        <h2 id="contact-title" class="display-title">Let’s connect.</h2>
+                        <p>Reach out about internships, collaborations, or anything I’ve built.</p>
+                        <a class="button button--ink email-button" href="mailto:elloganteng14@gmail.com">Email me</a>
+                    </div>
+                    <ul class="contact-links" aria-label="Find Ello online">
+                        <li><a href="https://www.linkedin.com/in/cyrillo-praditya-soeharto-b67605324/" target="_blank" rel="noopener">LinkedIn</a></li>
+                        <li><a href="https://github.com/crylllo" target="_blank" rel="noopener">GitHub</a></li>
+                        <li><a href="https://www.instagram.com/crylllo/" target="_blank" rel="noopener">Instagram</a></li>
+                        <li><a href="https://www.credly.com/users/cyrillo-soeharto" target="_blank" rel="noopener">Credly</a></li>
+                        <li><a href="https://ko-fi.com/crylllo" target="_blank" rel="noopener">Ko-fi</a></li>
+                        <li class="discord-handle">Discord <span>@similikiti4171</span></li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <p>© Cyrillo Praditya Soeharto</p>
+                <a href="#top">Back to top</a>
+            </div>
+        </footer>
+    </div>
 </body>
 </html>

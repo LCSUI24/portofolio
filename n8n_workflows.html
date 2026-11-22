@@ -8,7 +8,8 @@
     <title>n8n Workflows — Cyrillo Praditya Soeharto</title>
     <link rel="icon" href="assets/ello.svg" type="image/svg+xml">
     <link rel="preload" href="assets/big-shoulders-display.woff" as="font" type="font/woff" crossorigin>
-    <link rel="stylesheet" href="style.css?v=674056c3">
+    <link rel="stylesheet" href="style.css?v=d8a5f959">
+    <script src="script.js?v=d9cd292f" defer></script>
 </head>
 <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -21,64 +22,89 @@
                 <a href="index.html#contact">Contact</a>
             </nav>
             <a class="header-link" href="https://github.com/crylllo" target="_blank" rel="noopener">GitHub</a>
+            <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-menu" hidden>
+                Menu <span class="menu-icon" aria-hidden="true"></span>
+            </button>
         </div>
     </header>
 
-    <main id="main" class="archive" tabindex="-1">
-        <div class="container">
-            <div class="archive-heading">
-                <nav class="breadcrumbs" aria-label="Breadcrumb">
-                    <ol>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="projects.html#n8n">Projects</a></li>
-                        <li><span aria-current="page">n8n workflows</span></li>
-                    </ol>
+    <dialog id="site-menu" class="site-menu" aria-label="Site menu">
+        <div class="menu-panel">
+            <div class="container menu-content">
+                <div class="menu-top">
+                    <a class="wordmark" href="index.html" aria-label="Ello, home">ello<span>.</span></a>
+                    <button type="button" class="menu-toggle" data-menu-close autofocus>
+                        Close <span class="menu-icon menu-icon--close" aria-hidden="true"></span>
+                    </button>
+                </div>
+                <nav class="menu-navigation" aria-label="Main navigation">
+                    <a href="index.html"><span>Home</span></a>
+                    <a href="projects.html"><span>Work</span></a>
+                    <a href="index.html#about"><span>About</span></a>
+                    <a href="index.html#contact"><span>Contact</span></a>
+                    <a href="https://github.com/crylllo" target="_blank" rel="noopener"><span>GitHub</span></a>
                 </nav>
-                <h1 class="display-title">n8n workflows</h1>
-                <p>Two automations running on my self-hosted n8n instance.</p>
-            </div>
-
-            <div class="work-grid archive-grid workflows-grid">
-                <article class="work-card">
-                    <div class="cover cover--workflow">
-                        <div class="cover-art">
-                            <img src="assets/workflow-venyuk.webp" width="1682" height="749" alt="The node graph for Venyuk's AI chatbot" decoding="async">
-                        </div>
-                    </div>
-                    <div class="work-card-body">
-                        <p class="kicker">AI chatbot</p>
-                        <h2>Venyuk Chatbot</h2>
-                        <p>An n8n-powered chatbot for the Venyuk sports venue reservation app.</p>
-                        <div class="work-links">
-                            <a href="assets/workflow-venyuk.webp" aria-label="View Venyuk Chatbot workflow screenshot">View screenshot</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="work-card">
-                    <div class="cover cover--workflow">
-                        <div class="cover-art">
-                            <img src="assets/workflow-scele.webp" width="1683" height="746" alt="An n8n graph with steps for taking the SCeLE calendar and sending a WhatsApp reminder" decoding="async">
-                        </div>
-                    </div>
-                    <div class="work-card-body">
-                        <p class="kicker">Calendar automation</p>
-                        <h2>SCeLE Calendar Reminder</h2>
-                        <p>Reads the schedule from Universitas Indonesia’s learning platform and sends reminders on WhatsApp.</p>
-                        <div class="work-links">
-                            <a href="assets/workflow-scele.webp" aria-label="View SCeLE Calendar Reminder workflow screenshot">View screenshot</a>
-                        </div>
-                    </div>
-                </article>
             </div>
         </div>
-    </main>
+    </dialog>
 
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <p>© Cyrillo Praditya Soeharto</p>
-            <a href="index.html#contact">Contact</a>
-        </div>
-    </footer>
+    <div class="page-shell">
+        <main id="main" class="archive" tabindex="-1">
+            <div class="container">
+                <div class="archive-heading">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="projects.html#n8n">Projects</a></li>
+                            <li><span aria-current="page">n8n workflows</span></li>
+                        </ol>
+                    </nav>
+                    <h1 class="display-title">n8n workflows</h1>
+                    <p>Two automations running on my self-hosted n8n instance.</p>
+                </div>
+
+                <div class="work-grid archive-grid workflows-grid">
+                    <article class="work-card">
+                        <div class="cover cover--workflow">
+                            <div class="cover-art">
+                                <img src="assets/workflow-venyuk.webp" width="1682" height="749" alt="The node graph for Venyuk's AI chatbot" decoding="async">
+                            </div>
+                        </div>
+                        <div class="work-card-body">
+                            <p class="kicker">AI chatbot</p>
+                            <h2>Venyuk Chatbot</h2>
+                            <p>An n8n-powered chatbot for the Venyuk sports venue reservation app.</p>
+                            <div class="work-links">
+                                <a href="assets/workflow-venyuk.webp" aria-label="View Venyuk Chatbot workflow screenshot">View screenshot</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="cover cover--workflow">
+                            <div class="cover-art">
+                                <img src="assets/workflow-scele.webp" width="1683" height="746" alt="An n8n graph with steps for taking the SCeLE calendar and sending a WhatsApp reminder" decoding="async">
+                            </div>
+                        </div>
+                        <div class="work-card-body">
+                            <p class="kicker">Calendar automation</p>
+                            <h2>SCeLE Calendar Reminder</h2>
+                            <p>Reads the schedule from Universitas Indonesia’s learning platform and sends reminders on WhatsApp.</p>
+                            <div class="work-links">
+                                <a href="assets/workflow-scele.webp" aria-label="View SCeLE Calendar Reminder workflow screenshot">View screenshot</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <p>© Cyrillo Praditya Soeharto</p>
+                <a href="index.html#contact">Contact</a>
+            </div>
+        </footer>
+    </div>
 </body>
 </html>
