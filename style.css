@@ -663,7 +663,7 @@ html[data-menu-open] {
     position: relative;
     isolation: isolate;
     container-type: inline-size;
-    height: clamp(16.5rem, 52vw, 27rem);
+    height: clamp(20.25rem, 52vw, 27rem);
     overflow: clip;
     border-radius: var(--showcase-radius) var(--showcase-radius) 0 0;
     background:
@@ -681,8 +681,8 @@ html[data-menu-open] {
 }
 
 .gallery-stage::before {
-    width: 60%;
-    height: 53%;
+    width: 64%;
+    height: 64%;
     transform: translate(-50%, -50%) rotate(-20deg);
     border: 1px dashed #b7c6a98c;
     border-radius: 50%;
@@ -700,8 +700,8 @@ html[data-menu-open] {
 .gallery-thumbnail {
     z-index: var(--item-depth, 1);
     display: grid;
-    width: clamp(5.15rem, 20vw, 10.75rem);
-    width: clamp(5.15rem, 23cqi, 10.75rem);
+    width: clamp(5.15rem, 20vw, 9.5rem);
+    width: clamp(5.15rem, 22cqi, 9.5rem);
     min-height: 2.75rem;
     padding: 0;
     transform: translate(-50%, -50%) translate3d(var(--item-x, 0px), var(--item-y, 0px), 0);
@@ -813,6 +813,12 @@ html[data-menu-open] {
     width: 100%;
     border-radius: 0.38rem;
     box-shadow: 0 0.85rem 1.75rem #0b100b40;
+}
+
+.cover--f1 {
+    --mat: #1e1918;
+
+    background-image: radial-gradient(ellipse at 60% 50%, #553623, transparent 78%);
 }
 
 .cover--venyuk {

@@ -370,7 +370,7 @@ if (gallery) {
     let galleryFrame;
 
     const items = cards.map((card, index) => {
-        const name = card.querySelector("h3").textContent;
+        const name = card.dataset.galleryLabel || card.querySelector("h3").textContent;
         const cover = card.querySelector(".cover-art img[alt]:not([alt=''])");
         const thumbnail = document.createElement("button");
         const image = document.createElement("img");
@@ -403,8 +403,8 @@ if (gallery) {
     }
 
     function measureGallery() {
-        radiusX = stage.clientWidth * 0.30;
-        radiusY = stage.clientHeight * 0.265;
+        radiusX = stage.clientWidth * 0.32;
+        radiusY = stage.clientHeight * 0.32;
         positionGallery();
     }
 
