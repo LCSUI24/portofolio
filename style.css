@@ -663,7 +663,7 @@ html[data-menu-open] {
     position: relative;
     isolation: isolate;
     container-type: inline-size;
-    height: clamp(20.25rem, 52vw, 27rem);
+    height: clamp(22rem, 52vw, 27rem);
     overflow: clip;
     border-radius: var(--showcase-radius) var(--showcase-radius) 0 0;
     background:
@@ -681,8 +681,8 @@ html[data-menu-open] {
 }
 
 .gallery-stage::before {
-    width: 64%;
-    height: 64%;
+    width: 66%;
+    height: 68%;
     transform: translate(-50%, -50%) rotate(-20deg);
     border: 1px dashed #b7c6a98c;
     border-radius: 50%;
@@ -700,8 +700,8 @@ html[data-menu-open] {
 .gallery-thumbnail {
     z-index: var(--item-depth, 1);
     display: grid;
-    width: clamp(5.15rem, 20vw, 9.5rem);
-    width: clamp(5.15rem, 22cqi, 9.5rem);
+    width: clamp(5.15rem, 20vw, 9rem);
+    width: clamp(5.15rem, 21cqi, 9rem);
     min-height: 2.75rem;
     padding: 0;
     transform: translate(-50%, -50%) translate3d(var(--item-x, 0px), var(--item-y, 0px), 0);
@@ -715,7 +715,7 @@ html[data-menu-open] {
 
 .gallery-thumbnail img {
     width: 100%;
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 2 / 1;
     border-radius: 0.38rem 0.38rem 0 0;
     object-fit: cover;
     transition: filter 240ms, scale 240ms var(--ease);
@@ -813,6 +813,12 @@ html[data-menu-open] {
     width: 100%;
     border-radius: 0.38rem;
     box-shadow: 0 0.85rem 1.75rem #0b100b40;
+}
+
+.cover--blackbox {
+    --mat: #17191c;
+
+    background-image: radial-gradient(ellipse at 59% 54%, #3f271b, transparent 78%);
 }
 
 .cover--f1 {

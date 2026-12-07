@@ -358,7 +358,7 @@ if (gallery) {
     const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
     const cards = [...gallery.querySelectorAll("[data-gallery-projects] .work-card")];
     const angleStep = (Math.PI * 2) / cards.length;
-    const frontAngle = Math.PI / 2;
+    const frontAngle = (66 * Math.PI) / 180;
     const tilt = (-20 * Math.PI) / 180;
     const tiltCos = Math.cos(tilt);
     const tiltSin = Math.sin(tilt);
@@ -403,8 +403,8 @@ if (gallery) {
     }
 
     function measureGallery() {
-        radiusX = stage.clientWidth * 0.32;
-        radiusY = stage.clientHeight * 0.32;
+        radiusX = stage.clientWidth * 0.33;
+        radiusY = stage.clientHeight * 0.34;
         positionGallery();
     }
 
